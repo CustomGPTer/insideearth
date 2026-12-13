@@ -12,11 +12,31 @@
 
 Inside Earth takes you 6,371 km from the surface to the centre of the Earth, with live depth, pressure, temperature and gravity, illustrated scenes for every layer, a globe with a cut-away, an atlas of 16 real underground places, 521 rocks, minerals and fossils, the geological time scale and a quiz. It works offline and asks for no permissions at all.
 
-- Descend through the crust, mantle and core with live depth, pressure, temperature and gravity
-- Illustrated scenes for ocean ridges, black smokers, volcanoes and the deep mantle
-- A catalogue of 521 rocks, minerals and fossils, with formulas and specimen photographs
-- The geological time scale, seismic wave paths, a spinning globe and a quiz
-- No permissions at all: no internet, no adverts, no tracking
+### The expedition
+
+- **Surface to centre:** Descend 6,371 km with a progress bar, a fine depth window and exact depth entry.
+- **Live readings:** Depth, pressure, temperature and gravity from a model of the Earth's interior, with the uncertainty shown.
+- **Scenes for every depth:** Illustrated views from sedimentary rock and ocean ridges to the liquid metal outer core.
+- **Routes:** Continental and ocean routes, each with its own crust.
+
+### The planet
+
+- **Globe and cut-away:** A spinning globe from NASA imagery that opens to show the layers inside.
+- **Earth's layers:** The crust, mantle, transition zone and core, with what each is made of. Descend to any of them in one tap.
+- **Geological animations:** Plates, volcanoes, black smokers, seismic waves and the magnetic field.
+
+### Discover
+
+- **521 catalogue entries:** Rocks, minerals and fossils, searchable by name or formula, with mineral formulas and their make-up.
+- **Underground atlas:** 16 real places, from the Škocjan Caves and Kola Superdeep Borehole to the Mponeng gold mine.
+- **Geological time scale:** Eons, eras and periods from the international chart.
+- **Quiz and collection:** Mixed quizzes by topic, and a collection of your discoveries and favourites.
+
+### Your way
+
+- **Photo mode:** Save a picture of a scene to your phone's Pictures folder.
+- **Ambient sound:** Optional soundscapes as you descend.
+- **Settings:** Advanced science units, reduced motion and sound controls.
 
 ## Download the Inside Earth APK
 
